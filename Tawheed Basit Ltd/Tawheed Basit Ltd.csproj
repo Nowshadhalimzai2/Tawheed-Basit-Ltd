@@ -1,0 +1,488 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BE574501-7518-4855-AFB6-A56D05CC2FB4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Tawheed_Basit_Ltd</RootNamespace>
+    <AssemblyName>Tawheed Basit Ltd</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customer\NewCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer\.Designer.cs">
+      <DependentUpon>NewCustomer.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Log in\NewAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Log in\NewAccount.Designer.cs">
+      <DependentUpon>NewAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Notification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Notification.Designer.cs">
+      <DependentUpon>Notification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\FRMStatistics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\FRMStatistics.Designer.cs">
+      <DependentUpon>FRMStatistics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MYProfites.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\MYProfites.Designer.cs">
+      <DependentUpon>MYProfites.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Shareholderprofits.cs">
+      <DependentUpon>Shareholderprofits.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\StatisticsRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>StatisticsRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Bill_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Bill_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\frmShareHRpt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmShareHRpt.Designer.cs">
+      <DependentUpon>frmShareHRpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmTeller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmTeller.Designer.cs">
+      <DependentUpon>frmTeller.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmVend_report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmVend_report.Designer.cs">
+      <DependentUpon>frmVend_report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frm_Bill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frm_Bill.Designer.cs">
+      <DependentUpon>frm_Bill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frm_receipt_rpt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frm_receipt_rpt.Designer.cs">
+      <DependentUpon>frm_receipt_rpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frm_Cus_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frm_Cus_Report.Designer.cs">
+      <DependentUpon>frm_Cus_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Frm_HE_rpt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Frm_HE_rpt.Designer.cs">
+      <DependentUpon>Frm_HE_rpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Frm_OE_rpt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Frm_OE_rpt.Designer.cs">
+      <DependentUpon>Frm_OE_rpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\HE_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HE_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\OE_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>OE_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\frm_slip_rpt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frm_slip_rpt.Designer.cs">
+      <DependentUpon>frm_slip_rpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\receipt_report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>receipt_report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptTeller.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptTeller.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rpt_Customer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rpt_Customer.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rpt_Shareholder.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rpt_Shareholder.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Rpt_Vendor.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Rpt_Vendor.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Slip_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Slip_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Shareholder\New_Shareholder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Shareholder\New_Shareholder.Designer.cs">
+      <DependentUpon>New_Shareholder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistics\frmSharehProfit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Statistics\frmSharehProfit.Designer.cs">
+      <DependentUpon>frmSharehProfit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistics\frm_statistics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Statistics\frm_statistics.Designer.cs">
+      <DependentUpon>frm_statistics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistics\rpt_statistics.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rpt_statistics.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Statistics\Sh_profits.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sh_profits.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Teller\ReferenceCost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teller\ReferenceCost.Designer.cs">
+      <DependentUpon>ReferenceCost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vendor\New_Vendor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vendor\New_Vendor.Designer.cs">
+      <DependentUpon>New_Vendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teller\NewTeller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teller\NewTeller.Designer.cs">
+      <DependentUpon>NewTeller.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Log in\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Log in\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Stock\Update_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stock\Update_Stock.Designer.cs">
+      <DependentUpon>Update_Stock.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Customer\NewCustomer.resx">
+      <DependentUpon>NewCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Log in\NewAccount.resx">
+      <DependentUpon>NewAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Notification.resx">
+      <DependentUpon>Notification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\FRMStatistics.resx">
+      <DependentUpon>FRMStatistics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\MYProfites.resx">
+      <DependentUpon>MYProfites.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Shareholderprofits.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Shareholderprofits.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\StatisticsRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>StatisticsRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Bill_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Bill_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmShareHRpt.resx">
+      <DependentUpon>frmShareHRpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmTeller.resx">
+      <DependentUpon>frmTeller.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmVend_report.resx">
+      <DependentUpon>frmVend_report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frm_Bill.resx">
+      <DependentUpon>frm_Bill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frm_receipt_rpt.resx">
+      <DependentUpon>frm_receipt_rpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frm_Cus_Report.resx">
+      <DependentUpon>frm_Cus_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Frm_HE_rpt.resx">
+      <DependentUpon>Frm_HE_rpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Frm_OE_rpt.resx">
+      <DependentUpon>Frm_OE_rpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\HE_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>HE_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\OE_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>OE_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frm_slip_rpt.resx">
+      <DependentUpon>frm_slip_rpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\receipt_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>receipt_report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptTeller.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptTeller.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rpt_Customer.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rpt_Customer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rpt_Shareholder.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rpt_Shareholder.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Rpt_Vendor.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Rpt_Vendor.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Slip_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Slip_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Shareholder\New_Shareholder.resx">
+      <DependentUpon>New_Shareholder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\frmSharehProfit.resx">
+      <DependentUpon>frmSharehProfit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\frm_statistics.resx">
+      <DependentUpon>frm_statistics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\rpt_statistics.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rpt_statistics.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\Sh_profits.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sh_profits.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teller\ReferenceCost.resx">
+      <DependentUpon>ReferenceCost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vendor\New_Vendor.resx">
+      <DependentUpon>New_Vendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teller\NewTeller.resx">
+      <DependentUpon>NewTeller.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Log in\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Stock\Update_Stock.resx">
+      <DependentUpon>Update_Stock.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dark logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dark logo1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new Customer icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\whiteMBox.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MatchBox.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Recent Records\" />
+    <Folder Include="Remember File\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Tawheed_Basit.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Tawheed_Basit_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

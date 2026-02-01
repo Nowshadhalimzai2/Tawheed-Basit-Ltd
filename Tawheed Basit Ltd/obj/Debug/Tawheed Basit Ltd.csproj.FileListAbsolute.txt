@@ -1,0 +1,102 @@
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.exe.config
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.exe
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.pdb
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csprojAssemblyReference.cache
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Form1.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Properties.Resources.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.GenerateResource.cache
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.CoreCompileInputs.cache
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.exe
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.pdb
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Main_Form.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Update_Stock.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.NewTeller.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.NewCustomer.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.New_Vendor.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.New_Shareholder.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\stdole.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.CopyComplete
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.frm_slip_rpt.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.frm_Cus_Report.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.Frm_OE_rpt.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.Frm_HE_rpt.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.Shared.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frm_Bill.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frm_receipt_rpt.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Statistics.frm_statistics.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Log_in.NewAccount.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Statistics.frmSharehProfit.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmVend_report.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmShareHRpt.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmTeller.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Teller.ReferenceCost.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Notification.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.FRMStatistics.resources
+E:\My Projects\TBLtd\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.MYProfites.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.exe.config
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.exe
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed Basit Ltd.pdb
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.Shared.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\stdole.dll
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csprojAssemblyReference.cache
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.NewCustomer.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Log_in.NewAccount.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Notification.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.FRMStatistics.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.MYProfites.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmShareHRpt.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmTeller.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frmVend_report.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frm_Bill.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.frm_receipt_rpt.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.frm_Cus_Report.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.Frm_HE_rpt.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Reports.Frm_OE_rpt.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.frm_slip_rpt.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.New_Shareholder.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Statistics.frmSharehProfit.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Statistics.frm_statistics.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Teller.ReferenceCost.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.New_Vendor.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.NewTeller.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Form1.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Main_Form.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Properties.Resources.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed_Basit_Ltd.Update_Stock.resources
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.GenerateResource.cache
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.CoreCompileInputs.cache
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.csproj.CopyComplete
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.exe
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\obj\Debug\Tawheed Basit Ltd.pdb
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed_Basit.mdf
+D:\TBL Company Database\Tawheed Basit Ltd\Tawheed Basit Ltd\bin\Debug\Tawheed_Basit_log.ldf
